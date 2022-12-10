@@ -5,7 +5,10 @@ Hey there! Here is a complete list of resources for someone looking forward to g
 Refer to the end of the list for interesting reads and real life applications of ML.
 
 ### Python Basics
-1] https://github.com/pskalbhav1/ML-IEEESBM/wiki/Python
+1] 1]https://www.programiz.com/python-programming
+   2]https://www.coursera.org/learn/python
+   3]https://www.geeksforgeeks.org/python-basics/
+   4]https://www.youtube.com/watch?v=eXBD2bB9-RA&list=PLQVvvaa0QuDeAams7fkdcwOGBpGdHpXln
 
 2] https://github.com/pskalbhav1/ML-IEEESBM/wiki/Questions-1
 
